@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;700&family=Abril+Fatface&family=Inter:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap');
+
+/* ---------- 主题一：温暖木质 (Warm Wood) —— 社区餐馆 ---------- */
+.theme-warm-wood {
+  --bg: #FAF6F0;
+  --surface: #F0E6D8;
+  --surface-2: #E4D4BC;
+  --text: #3B2A1E;
+  --text-muted: #7A6A57;
+  --accent: #B5652D;
+  --accent-2: #6B7A4A;
+  --border: #DCC9AC;
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Inter', sans-serif;
+  --radius: 4px;
+}
+
+/* ---------- 主题二：现代简约 (Modern Minimal) —— 通用现代店铺 ---------- */
+.theme-modern-minimal {
+  --bg: #F7F7F5;
+  --surface: #FFFFFF;
+  --surface-2: #EDEDEA;
+  --text: #1C1C1C;
+  --text-muted: #63635E;
+  --accent: #2F5D50;
+  --accent-2: #C9A227;
+  --border: #DEDEDA;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --radius: 2px;
+}
+
+/* ---------- 主题三：复古理发 (Retro Barber) —— 美甲/理发店 ---------- */
+.theme-retro-barber {
+  --bg: #F3EBDD;
+  --surface: #EADFC8;
+  --surface-2: #DFCFAE;
+  --text: #2B2118;
+  --text-muted: #6B5C48;
+  --accent: #7A2E2E;
+  --accent-2: #B08D57;
+  --border: #CBB68F;
+  --font-display: 'Abril Fatface', serif;
+  --font-body: 'DM Sans', sans-serif;
+  --radius: 0px;
+}

@@ -1,0 +1,47 @@
+{
+  "shopId": "luna-nails",
+  "vertical": "salon",
+  "theme": "retro-barber",
+  "demoMode": true,
+  "meta": {
+    "name": "Luna Nails & Spa",
+    "tagline": "A little joy at your fingertips",
+    "logoUrl": "",
+    "heroImageUrl": "https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=1600&auto=format&fit=crop"
+  },
+  "contact": {
+    "phone": "(661) 555-0146",
+    "email": "book@lunanails.com",
+    "address": "456 Chester Ave, Bakersfield, CA",
+    "lat": 35.3733,
+    "lng": -119.0187,
+    "socials": {
+      "instagram": "https://instagram.com",
+      "facebook": "",
+      "yelp": "https://yelp.com"
+    }
+  },
+  "hours": [
+    { "day": "Mon", "open": "", "close": "", "closed": true },
+    { "day": "Tue", "open": "10:00", "close": "19:00", "closed": false },
+    { "day": "Wed", "open": "10:00", "close": "19:00", "closed": false },
+    { "day": "Thu", "open": "10:00", "close": "19:00", "closed": false },
+    { "day": "Fri", "open": "10:00", "close": "20:00", "closed": false },
+    { "day": "Sat", "open": "09:00", "close": "18:00", "closed": false },
+    { "day": "Sun", "open": "10:00", "close": "16:00", "closed": false }
+  ],
+  "about": {
+    "description": "Luna Nails & Spa focuses on precise manicures and hand care in a calm, quiet space. All tools are individually sterilized. Our team averages 5+ years of experience and specializes in hand-painted and gel designs.",
+    "highlights": ["Individually sterilized tools", "5+ years experience", "Appointments available"]
+  },
+  "items": [
+    { "id": "svc-1", "category": "Manicure", "name": "Classic Gel Manicure", "price": "35", "description": "Basic care plus gel color", "imageUrl": "https://images.unsplash.com/photo-1604902396830-aca29e19b067?q=80&w=800&auto=format&fit=crop" },
+    { "id": "svc-2", "category": "Manicure", "name": "Hand-Painted Nail Art", "price": "55", "description": "Custom design, rhinestones included", "imageUrl": "https://images.unsplash.com/photo-1610992015732-2449b0f96d84?q=80&w=800&auto=format&fit=crop" },
+    { "id": "svc-3", "category": "Care", "name": "Deep Hand Treatment", "price": "40", "description": "Exfoliation, massage, and mask", "imageUrl": "https://images.unsplash.com/photo-1596178060810-72660fe4c453?q=80&w=800&auto=format&fit=crop" }
+  ],
+  "gallery": [
+    "https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1571290274554-6a2eaa771e5f?q=80&w=800&auto=format&fit=crop"
+  ]
+}

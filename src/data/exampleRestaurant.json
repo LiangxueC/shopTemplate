@@ -1,0 +1,48 @@
+{
+  "shopId": "joes-diner",
+  "vertical": "restaurant",
+  "theme": "warm-wood",
+  "demoMode": true,
+  "meta": {
+    "name": "Joe's Diner",
+    "tagline": "Corner-shop cooking, the same way for 30 years",
+    "logoUrl": "",
+    "heroImageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1600&auto=format&fit=crop"
+  },
+  "contact": {
+    "phone": "(661) 555-0192",
+    "email": "hello@joesdiner.com",
+    "address": "123 Main St, Bakersfield, CA",
+    "lat": 35.3733,
+    "lng": -119.0187,
+    "socials": {
+      "instagram": "https://instagram.com",
+      "facebook": "https://facebook.com",
+      "yelp": "https://yelp.com"
+    }
+  },
+  "hours": [
+    { "day": "Mon", "open": "09:00", "close": "20:00", "closed": false },
+    { "day": "Tue", "open": "09:00", "close": "20:00", "closed": false },
+    { "day": "Wed", "open": "09:00", "close": "20:00", "closed": false },
+    { "day": "Thu", "open": "09:00", "close": "20:00", "closed": false },
+    { "day": "Fri", "open": "09:00", "close": "21:00", "closed": false },
+    { "day": "Sat", "open": "10:00", "close": "21:00", "closed": false },
+    { "day": "Sun", "open": "", "close": "", "closed": true }
+  ],
+  "about": {
+    "description": "Joe's Diner has been on this corner for 30 years, passed from the first generation to the second. Our signature burgers and hand-spun shakes are a piece of the city's memory for regulars. We cook everything fresh daily and never use pre-made ingredients.",
+    "highlights": ["Made fresh daily", "Local ingredients", "Family recipe"]
+  },
+  "items": [
+    { "id": "item-1", "category": "Signature", "name": "Classic Cheeseburger", "price": "12.99", "description": "Hand-pattied beef, toasted bun, house sauce", "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=800&auto=format&fit=crop" },
+    { "id": "item-2", "category": "Signature", "name": "Crispy Chicken Sandwich", "price": "10.99", "description": "Brined 24 hours, fried to order", "imageUrl": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?q=80&w=800&auto=format&fit=crop" },
+    { "id": "item-3", "category": "Sides", "name": "Hand-Cut Fries", "price": "5.99", "description": "Fresh-cut potatoes, fried in-house", "imageUrl": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?q=80&w=800&auto=format&fit=crop" },
+    { "id": "item-4", "category": "Drinks", "name": "Vanilla Milkshake", "price": "6.50", "description": "Made with house-churned ice cream", "imageUrl": "https://images.unsplash.com/photo-1541658016709-82535e94bc69?q=80&w=800&auto=format&fit=crop" }
+  ],
+  "gallery": [
+    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=800&auto=format&fit=crop"
+  ]
+}
